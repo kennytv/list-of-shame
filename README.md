@@ -60,6 +60,7 @@ A non-exhaustive list of dank projects.
 * [ViaVersion](https://github.com/ViaVersion/ViaVersion) - Continuously allows evil to exist.
 * [ProtocolSupport](https://www.spigotmc.org/resources/protocolsupport.7201/) - Like ViaBackwards, just with even
   more evil.
+* [Geyser](https://github.com/GeyserMC/Geyser) - Promotes the use of buggy software on servers.
 * [Retrooper](https://github.com/kennytv/list-of-shame/issues/46)
 * [Retrooper, again](https://github.com/kennytv/list-of-shame/pull/67)
 * [The Duper Trooper](https://www.youtube.com/channel/UC_Nuc3040H1WjeO9aoY4NPg) - Clickbait YouTube channel that "leaks"
